@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemcblm:warped_waffle_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "A",
+      "B",
+      "A"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:warped_planks"
+      },
+      "B": {
+        "item": "minecraft:bamboo"
+      }
+    },
+    "result": {
+      "item": "emomcemcblm:warped_waffle_door",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemcblm:dark_oak_glasstrapdoor",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

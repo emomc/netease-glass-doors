@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemcblm:metal_hospital_door",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemcblm:jungle_cottage_door",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

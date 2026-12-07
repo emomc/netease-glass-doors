@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Glass doors and Macaw's Doors. Resource pack.",
+    "min_engine_version": [
+      1,
+      20,
+      10
+    ],
+    "name": "resource_pack",
+    "uuid": "d0639aaf-b19e-4aaa-bfb9-7fd739795dc6",
+    "version": [
+      0,
+      0,
+      1
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "1a72d1f4-0059-4ad5-ba80-692330944f06",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

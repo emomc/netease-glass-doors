@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcemcblm:iron_glasstrapdoor_reverse"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "emomcemcblm:iron_glasstrapdoor"
+      }
+    ],
+    "result": {
+      "item": "minecraft:iron_trapdoor",
+      "count": 1
+    }
+  }
+}

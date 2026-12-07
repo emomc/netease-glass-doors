@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Glass doors and Macaw's Doors. Behavior pack.",
+    "min_engine_version": [
+      1,
+      20,
+      10
+    ],
+    "name": "behavior_pack",
+    "uuid": "e1c7555c-4b8c-4392-8255-58a755b976f6",
+    "version": [
+      0,
+      0,
+      1
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e61481c0-5c0c-4137-81e0-88f5f22f69f2",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "emomcemcblm:oak_glassdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_glasstrapdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_glassdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_glasstrapdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_glassdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_glasstrapdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_glassdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_glasstrapdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_glassdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_glasstrapdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_glassdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_glasstrapdoor": {
+    "sound": "wood"
+  },
+  "emomcemcblm:iron_glassdoor": {
+    "sound": "metal"
+  },
+  "emomcemcblm:iron_glasstrapdoor": {
+    "sound": "metal"
+  },
+  "emomcemcblm:acacia_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:acacia_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:bamboo_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:birch_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:cherry_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:crimson_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:dark_oak_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:jungle_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:mangrove_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:metal_door": {
+    "sound": "metal"
+  },
+  "emomcemcblm:metal_hospital_door": {
+    "sound": "metal"
+  },
+  "emomcemcblm:metal_reinforced_door": {
+    "sound": "metal"
+  },
+  "emomcemcblm:metal_warning_door": {
+    "sound": "metal"
+  },
+  "emomcemcblm:metal_windowed_door": {
+    "sound": "metal"
+  },
+  "emomcemcblm:oak_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:oak_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_mystic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:spruce_whispering_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:store_door": {
+    "sound": "metal"
+  },
+  "emomcemcblm:warped_bamboo_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_barn_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_beach_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_classic_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_cottage_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_four_panel_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_modern_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_nether_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_paper_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_swamp_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_tropical_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_waffle_door": {
+    "sound": "wood"
+  },
+  "emomcemcblm:warped_whispering_door": {
+    "sound": "wood"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcemcblm:acacia_glassdoor_reverse"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "emomcemcblm:acacia_glassdoor"
+      }
+    ],
+    "result": {
+      "item": "minecraft:acacia_door",
+      "count": 1
+    }
+  }
+}

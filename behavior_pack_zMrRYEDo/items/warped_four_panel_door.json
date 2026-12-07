@@ -1,0 +1,16 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemcblm:warped_four_panel_door",
+      "category": "construction"
+    },
+    "components": {
+      "minecraft:icon": "emomcemcblm:warped_four_panel_door",
+      "minecraft:block_placer": {
+        "block": "emomcemcblm:warped_four_panel_door"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

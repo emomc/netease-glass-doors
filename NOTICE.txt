@@ -1,0 +1,13 @@
+Textures, models and recipes in this addon are adapted from:
+
+Modern Glass Doors by kyrptonaught.
+https://github.com/kyrptonaught/Glass-Doors
+License: MIT (THIRD_PARTY_LICENSE.txt).
+Continued upstream: https://github.com/ReviversMC/modern-glass-doors
+
+Macaw's Doors by Sketch Macaw.
+https://github.com/sketchmacaw/MacawsDoors
+License: MIT (THIRD_PARTY_LICENSE_MACAW.txt).
+Door textures and crafting recipes are taken from mcw-doors 1.1.5 (Minecraft 1.20.1).
+Japanese doors, stable doors, western doors, bark glass doors, garage doors
+and portcullises are not included. Their Java models are not flat door sheets.

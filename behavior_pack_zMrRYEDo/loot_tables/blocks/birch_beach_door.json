@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemcblm:birch_beach_door",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

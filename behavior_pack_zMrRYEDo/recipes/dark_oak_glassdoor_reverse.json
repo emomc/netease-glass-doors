@@ -1,0 +1,20 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcemcblm:dark_oak_glassdoor_reverse"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "emomcemcblm:dark_oak_glassdoor"
+      }
+    ],
+    "result": {
+      "item": "minecraft:dark_oak_door",
+      "count": 1
+    }
+  }
+}

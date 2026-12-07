@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemcblm:crimson_beach_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "A",
+      "B",
+      "A"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:crimson_planks"
+      },
+      "B": {
+        "item": "minecraft:sand"
+      }
+    },
+    "result": {
+      "item": "emomcemcblm:crimson_beach_door",
+      "count": 1
+    }
+  }
+}

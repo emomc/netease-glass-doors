@@ -1,0 +1,27 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemcblm:metal_windowed_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "B",
+      "A"
+    ],
+    "key": {
+      "B": {
+        "item": "minecraft:glass_pane"
+      },
+      "A": {
+        "item": "emomcemcblm:metal_door"
+      }
+    },
+    "result": {
+      "item": "emomcemcblm:metal_windowed_door",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemcblm:crimson_modern_door"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AB",
+      "AA",
+      "AB"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:crimson_planks"
+      },
+      "B": {
+        "item": "minecraft:glass_pane"
+      }
+    },
+    "result": {
+      "item": "emomcemcblm:crimson_modern_door",
+      "count": 3
+    }
+  }
+}
